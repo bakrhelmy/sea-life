@@ -1,0 +1,116 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.certs {
+  @include section-padding;
+  background-color: $color-white;
+}
+
+.certs__container {
+  @include container;
+}
+
+.certs__header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto $spacing-12;
+
+  @include md { margin-bottom: $spacing-8; }
+}
+
+.certs__label {
+  display: inline-block;
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $color-primary;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: $spacing-3;
+  padding-bottom: $spacing-2;
+  border-bottom: 2px solid $color-accent;
+}
+
+.certs__title {
+  font-size: $font-size-4xl;
+  color: $color-gray-900;
+  font-weight: 800;
+  margin-bottom: $spacing-4;
+
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; }
+}
+
+.certs__subtitle {
+  font-size: $font-size-base;
+  color: $color-text-light;
+  line-height: 1.8;
+}
+
+.certs__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-5;
+
+  @include lg { grid-template-columns: repeat(2, 1fr); }
+  @include sm {
+    grid-template-columns: 1fr;
+    gap: $spacing-4;
+  }
+}
+
+.card {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-4;
+  padding: $spacing-5;
+  background: $color-white;
+  border: 1px solid $color-gray-200;
+  border-radius: $border-radius-lg;
+  transition: all $transition-base;
+
+  &:hover {
+    border-color: $color-primary-light;
+    box-shadow: 0 8px 24px rgba(139, 0, 0, 0.08);
+    transform: translateY(-3px);
+  }
+}
+
+.card__avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: $border-radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 800;
+  color: $color-white;
+  flex-shrink: 0;
+  letter-spacing: 0.5px;
+}
+
+.card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.card__name {
+  font-size: $font-size-base;
+  font-weight: 800;
+  color: $color-gray-900;
+  margin-bottom: 3px;
+}
+
+.card__full {
+  font-size: $font-size-xs;
+  font-weight: 600;
+  color: $color-primary;
+  margin-bottom: $spacing-2;
+  line-height: 1.4;
+}
+
+.card__desc {
+  font-size: $font-size-xs;
+  color: $color-text-light;
+  line-height: 1.6;
+}

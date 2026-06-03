@@ -1,0 +1,239 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.footer {
+  background-color: $color-gray-900;
+}
+
+// ---- TOP ----
+.footer__top {
+  padding: $spacing-16 0 $spacing-12;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+
+  @include md {
+    padding: $spacing-12 0 $spacing-10;
+  }
+}
+
+.footer__container {
+  @include container;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1.5fr;
+  gap: $spacing-10;
+
+  @include lg {
+    grid-template-columns: 1fr 1fr;
+    gap: $spacing-8;
+  }
+
+  @include md {
+    grid-template-columns: 1fr 1fr;
+    gap: $spacing-6;
+  }
+
+  @include sm {
+    grid-template-columns: 1fr;
+    gap: $spacing-8;
+  }
+}
+
+// ---- Column shared ----
+.col {}
+
+.col__logo {
+  margin-bottom: $spacing-4;
+  img {
+    border-radius: $border-radius-full;
+    border: 2px solid rgba(255,215,0,0.3);
+  }
+}
+
+.col__tagline {
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $color-accent;
+  margin-bottom: $spacing-3;
+  letter-spacing: 0.3px;
+}
+
+.col__desc {
+  font-size: $font-size-sm;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.8;
+  margin-bottom: $spacing-4;
+}
+
+.col__accreditation {
+  font-size: 11px;
+  color: rgba(255,255,255,0.35);
+  line-height: 1.6;
+  padding: $spacing-3;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: $border-radius-sm;
+}
+
+.col__title {
+  font-size: $font-size-base;
+  font-weight: 700;
+  color: $color-white;
+  margin-bottom: $spacing-5;
+  position: relative;
+  padding-bottom: $spacing-3;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    inset-inline-start: 0;
+    width: 30px;
+    height: 2px;
+    background-color: $color-accent;
+    border-radius: 1px;
+  }
+}
+
+.col__list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-3;
+}
+
+.col__link {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+  font-size: $font-size-sm;
+  color: rgba(255,255,255,0.55);
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $color-accent;
+
+    .col__arrow {
+      transform: translateX(-3px);
+    }
+  }
+
+  :lang(en) & {
+    .col__arrow {
+      transform: scaleX(-1);
+    }
+
+    &:hover .col__arrow {
+      transform: scaleX(-1) translateX(-3px);
+    }
+  }
+}
+
+.col__arrow {
+  font-size: $font-size-sm;
+  transition: transform $transition-fast;
+  display: inline-block;
+}
+
+.col__service {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+  font-size: $font-size-sm;
+  color: rgba(255,255,255,0.55);
+}
+
+.col__dot {
+  width: 5px;
+  height: 5px;
+  border-radius: $border-radius-full;
+  background-color: $color-accent;
+  flex-shrink: 0;
+}
+
+// ---- Contact list ----
+.col__contact_list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-4;
+}
+
+.col__contact_item {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-3;
+  font-size: $font-size-sm;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.6;
+}
+
+.col__contact_icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: $color-accent;
+
+  svg {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.col__contact_link {
+  color: rgba(255,255,255,0.55);
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $color-accent;
+  }
+}
+
+// ---- BOTTOM ----
+.footer__bottom {
+  padding: $spacing-5 0;
+}
+
+.footer__bottom_container {
+  @include container;
+  @include flex-between;
+  gap: $spacing-4;
+  flex-wrap: wrap;
+
+  @include sm {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.footer__copyright {
+  font-size: $font-size-sm;
+  color: rgba(255,255,255,0.35);
+}
+
+.footer__socials {
+  display: flex;
+  gap: $spacing-3;
+}
+
+.footer__social {
+  width: 36px;
+  height: 36px;
+  border-radius: $border-radius-full;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.55);
+  transition: all $transition-fast;
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  &:hover {
+    background: $color-primary;
+    border-color: $color-primary;
+    color: $color-white;
+    transform: translateY(-2px);
+  }
+}

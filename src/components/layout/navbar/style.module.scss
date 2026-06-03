@@ -1,0 +1,106 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: $navbar-height;
+  background-color: transparent;
+  box-shadow: none;
+  transition: none;
+}
+.navbar__container {
+  @include container;
+  @include flex-between;
+  height: 100%;
+}
+
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: $spacing-8;
+
+  @include md {
+    display: none;
+  }
+
+  a {
+    color: $color-white;
+    font-size: $font-size-sm;
+    font-weight: 500;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: $spacing-4;
+}
+
+.navbar__lang {
+  color: $color-white;
+  border: 1px solid $color-white;
+  padding: $spacing-1 $spacing-4;
+  border-radius: $border-radius-sm;
+  font-size: $font-size-sm;
+  font-weight: 600;
+  transition: all $transition-fast;
+
+  &:hover {
+    background-color: $color-white;
+    color: $color-primary;
+  }
+}
+
+.navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: $spacing-2;
+
+  @include md {
+    display: flex;
+  }
+
+  span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: $color-white;
+    border-radius: $border-radius-full;
+    transition: all $transition-fast;
+  }
+}
+
+.navbar__mobile {
+  background-color: $color-primary-dark;
+  padding: $spacing-4 $spacing-6;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-4;
+
+  a {
+    color: $color-white;
+    font-size: $font-size-base;
+    font-weight: 500;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+}

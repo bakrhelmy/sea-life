@@ -1,0 +1,57 @@
+{
+  "page_hero": {
+    "title": "About Us",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "About Us"
+  },
+  "definition": {
+    "label": "Who We Are",
+    "title": "Sea Life for Rescue & Water Safety Services",
+    "text": "Sea Life Company for Rescue, Water Safety, and First Aid Services is a specialized company in securing water bodies, providing first aid, and training and qualifying lifeguards.",
+    "scope_title": "Our Scope",
+    "scope_items": ["Beaches", "Swimming Pools", "Water Games", "Lakes"],
+    "tagline": "We All Work For Your Life"
+  },
+  "objectives": {
+    "label": "Our Objectives",
+    "title": "What We Strive to Achieve",
+    "text": "Sea Life strives to promote the culture of rescue, water safety, and first aid, reduce drowning incidents, and secure water bodies using the best modern methods in accordance with the internationally recognized standards of the Egyptian Diving and Lifesaving Federation and the International Lifesaving Federation ILS.",
+    "items": [
+      { "icon": "shield", "title": "Promote Rescue Culture",      "desc": "Spreading water safety and first aid awareness across communities and the tourism sector" },
+      { "icon": "wave",   "title": "Reduce Drowning Incidents",   "desc": "Minimizing drowning incidents by securing water bodies with trained and qualified personnel" },
+      { "icon": "globe",  "title": "International Standards",     "desc": "Applying the latest rescue techniques according to Egyptian Federation and ILS international standards" }
+    ]
+  },
+  "vision_mission": {
+    "vision_label": "Our Vision",
+    "vision_title": "Excellence & Leadership",
+    "vision_text": "Sea Life Foundation strives to achieve excellence and leadership in the fields of rescue, training, and first aid, and to meet the needs of villages and tourist resorts in order to provide the highest levels of safety for all beachgoers, swimmers, and water sports enthusiasts.",
+    "mission_label": "Our Mission",
+    "mission_title": "A Training & Educational Institution",
+    "mission_text": "Sea Life is a training and educational institution that works to achieve its mission through:",
+    "mission_items": [
+      { "number": "01", "title": "Outstanding Lifeguard Preparation", "desc": "Preparing outstanding lifeguards in rescue, water safety, and first aid to meet the needs of villages, tourist resorts, and hotels at the local and regional levels" },
+      { "number": "02", "title": "Service Development",               "desc": "Developing and improving services provided to elevate the profession of lifeguarding and lifeguards" },
+      { "number": "03", "title": "Awareness Spreading",               "desc": "Contributing to sports awareness and the role of lifeguarding through seminars, workshops, first aid lectures, and water safety training" }
+    ]
+  },
+  "certifications": {
+    "label": "Our Accreditations",
+    "title": "Accreditation & Partnership Bodies",
+    "subtitle": "Accredited by the most prominent international and local organizations specializing in rescue and water safety",
+    "items": [
+      { "name": "ILS",          "full": "International Life Saving Federation",    "desc": "The world's highest authority in water rescue and lifesaving",                              "color": "#003580" },
+      { "name": "EDLF",         "full": "Egyptian Diving & Lifesaving Federation", "desc": "The official Egyptian accreditation body for diving and lifesaving",                        "color": "#006633" },
+      { "name": "Ambulance",    "full": "Egyptian Ambulance Authority",            "desc": "The Egyptian governmental authority responsible for field emergency services",               "color": "#CC0000" },
+      { "name": "ERC",          "full": "Egyptian Resuscitation Council",          "desc": "The national council specializing in CPR and resuscitation protocols",                       "color": "#8B0000" },
+      { "name": "Kokshikan",    "full": "Kokshikan University — Japan",            "desc": "Professional Pre-Hospital Medical Care Program — Japan",                                    "color": "#BC002D" },
+      { "name": "Ain Shams",    "full": "Ain Shams University",                   "desc": "Egyptian Fellowship in Ambulance — Ain Shams University",                                   "color": "#004B87" }
+    ]
+  },
+  "cta": {
+    "title": "Explore Our Services",
+    "subtitle": "We provide comprehensive solutions to secure your water facilities according to the highest international standards",
+    "btn_services": "Our Services",
+    "btn_contact": "Contact Us"
+  }
+}

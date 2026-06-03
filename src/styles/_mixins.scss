@@ -1,0 +1,48 @@
+@use 'variables' as *;
+
+// Responsive
+@mixin sm {
+  @media (max-width: #{$bp-sm}) { @content; }
+}
+@mixin md {
+  @media (max-width: #{$bp-md}) { @content; }
+}
+@mixin lg {
+  @media (max-width: #{$bp-lg}) { @content; }
+}
+@mixin xl {
+  @media (max-width: #{$bp-xl}) { @content; }
+}
+
+// Container
+@mixin container {
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 $spacing-6;
+
+  @include md {
+    padding: 0 $spacing-4;
+  }
+}
+
+// Flex helpers
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+// Section padding
+@mixin section-padding {
+  padding: $spacing-20 0;
+
+  @include md {
+    padding: $spacing-12 0;
+  }
+}

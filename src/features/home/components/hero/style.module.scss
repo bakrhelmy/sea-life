@@ -1,0 +1,211 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.55) 0%,
+    rgba(80, 0, 0, 0.45) 50%,
+    rgba(0, 0, 0, 0.7) 100%
+  );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: calc(#{$navbar-height} + #{$spacing-8}) $spacing-6 $spacing-16;
+  max-width: 860px;
+  width: 100%;
+  margin: 0 auto;
+
+  @include md {
+    padding: calc(#{$navbar-height} + #{$spacing-6}) $spacing-4 $spacing-12;
+  }
+
+  @include sm {
+    padding: calc(#{$navbar-height} + #{$spacing-4}) $spacing-4 $spacing-10;
+  }
+}
+
+.hero__logo {
+  margin-bottom: $spacing-6;
+  display: flex;
+  justify-content: center;
+
+  img {
+    border-radius: $border-radius-full;
+    border: 3px solid rgba(255, 215, 0, 0.5);
+    box-shadow: 0 0 30px rgba(139, 0, 0, 0.5);
+
+    @include sm {
+      width: 90px !important;
+      height: 90px !important;
+    }
+  }
+}
+
+.hero__title {
+  font-size: $font-size-5xl;
+  color: $color-white;
+  font-weight: 800;
+  margin-bottom: $spacing-3;
+  letter-spacing: -0.5px;
+
+  @include md {
+    font-size: $font-size-4xl;
+  }
+
+  @include sm {
+    font-size: $font-size-3xl;
+  }
+}
+
+.hero__subtitle {
+  font-size: $font-size-xl;
+  color: $color-accent;
+  font-weight: 600;
+  margin-bottom: $spacing-4;
+
+  @include md {
+    font-size: $font-size-lg;
+  }
+
+  @include sm {
+    font-size: $font-size-base;
+  }
+}
+
+.hero__tagline {
+  font-size: $font-size-lg;
+  color: rgba(255, 255, 255, 0.82);
+  margin-bottom: $spacing-10;
+  line-height: 1.8;
+  max-width: 600px;
+  margin-inline: auto;
+  margin-bottom: $spacing-10;
+
+  @include md {
+    font-size: $font-size-base;
+    margin-bottom: $spacing-8;
+  }
+}
+
+.hero__actions {
+  display: flex;
+  gap: $spacing-4;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  @include sm {
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-3;
+  }
+}
+
+.hero__btn_primary {
+  background-color: $color-accent;
+  color: $color-primary-dark;
+  padding: $spacing-4 $spacing-10;
+  border-radius: $border-radius-md;
+  font-weight: 700;
+  font-size: $font-size-base;
+  transition: all $transition-base;
+  display: inline-block;
+
+  &:hover {
+    background-color: $color-white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  @include sm {
+    width: 220px;
+    text-align: center;
+    padding: $spacing-3 $spacing-6;
+  }
+}
+
+.hero__btn_secondary {
+  background-color: transparent;
+  color: $color-white;
+  padding: $spacing-4 $spacing-10;
+  border-radius: $border-radius-md;
+  font-weight: 600;
+  font-size: $font-size-base;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  transition: all $transition-base;
+  display: inline-block;
+
+  &:hover {
+    background-color: $color-white;
+    color: $color-primary;
+    border-color: $color-white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  @include sm {
+    width: 220px;
+    text-align: center;
+    padding: $spacing-3 $spacing-6;
+  }
+}
+
+.hero__scroll {
+  position: absolute;
+  bottom: $spacing-8;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+
+  span {
+    display: block;
+    width: 26px;
+    height: 42px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 13px;
+    position: relative;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 8px;
+      background: $color-accent;
+      border-radius: 2px;
+      animation: scrollDown 1.6s ease-in-out infinite;
+    }
+  }
+
+  @include sm {
+    display: none;
+  }
+}
+
+@keyframes scrollDown {
+  0% { opacity: 1; top: 6px; }
+  100% { opacity: 0; top: 20px; }
+}

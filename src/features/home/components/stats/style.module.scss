@@ -1,0 +1,74 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.stats {
+  background-color: $color-primary;
+  padding: $spacing-12 0;
+
+  @include md {
+    padding: $spacing-10 0;
+  }
+}
+
+.stats__container {
+  @include container;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: $spacing-8;
+
+  @include lg {
+    grid-template-columns: repeat(2, 1fr);
+    gap: $spacing-6;
+  }
+
+  @include sm {
+    grid-template-columns: repeat(2, 1fr);
+    gap: $spacing-4;
+  }
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: $spacing-4;
+  position: relative;
+
+  &:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    inset-inline-end: 0;
+    top: 20%;
+    height: 60%;
+    width: 1px;
+    background: rgba(255, 255, 255, 0.2);
+
+    @include lg {
+      display: none;
+    }
+  }
+}
+
+.stat__number {
+  font-size: $font-size-5xl;
+  font-weight: 800;
+  color: $color-accent;
+  line-height: 1;
+  margin-bottom: $spacing-2;
+
+  @include md {
+    font-size: $font-size-4xl;
+  }
+
+  @include sm {
+    font-size: $font-size-3xl;
+  }
+}
+
+.stat__label {
+  font-size: $font-size-sm;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}

@@ -1,0 +1,131 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.objectives {
+  @include section-padding;
+  background-color: $color-gray-100;
+}
+
+.objectives__container {
+  @include container;
+}
+
+.objectives__header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto $spacing-12;
+
+  @include md { margin-bottom: $spacing-8; }
+}
+
+.objectives__label {
+  display: inline-block;
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $color-primary;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: $spacing-3;
+  padding-bottom: $spacing-2;
+  border-bottom: 2px solid $color-accent;
+}
+
+.objectives__title {
+  font-size: $font-size-4xl;
+  color: $color-gray-900;
+  font-weight: 800;
+  margin-bottom: $spacing-5;
+
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; }
+}
+
+.objectives__text {
+  font-size: $font-size-base;
+  color: $color-text-light;
+  line-height: 1.9;
+}
+
+.objectives__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-6;
+
+  @include md {
+    grid-template-columns: 1fr;
+    gap: $spacing-4;
+  }
+}
+
+.card {
+  background: $color-white;
+  border-radius: $border-radius-lg;
+  padding: $spacing-8 $spacing-6;
+  border: 1px solid $color-gray-200;
+  transition: all $transition-base;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(to right, $color-primary, $color-primary-light);
+    opacity: 0;
+    transition: opacity $transition-base;
+  }
+
+  &:hover {
+    box-shadow: 0 16px 40px rgba(139, 0, 0, 0.1);
+    transform: translateY(-4px);
+    border-color: transparent;
+    &::before { opacity: 1; }
+    .card__icon {
+      background: linear-gradient(135deg, $color-primary, $color-primary-light);
+      color: $color-white;
+    }
+  }
+
+  @include md {
+    display: flex;
+    align-items: flex-start;
+    gap: $spacing-4;
+    padding: $spacing-5;
+  }
+}
+
+.card__icon {
+  width: 60px;
+  height: 60px;
+  border-radius: $border-radius-md;
+  background: rgba(139, 0, 0, 0.07);
+  color: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: $spacing-5;
+  transition: all $transition-base;
+  flex-shrink: 0;
+
+  svg { width: 28px; height: 28px; }
+
+  @include md { margin-bottom: 0; }
+}
+
+.card__title {
+  font-size: $font-size-xl;
+  color: $color-gray-900;
+  font-weight: 700;
+  margin-bottom: $spacing-3;
+
+  @include md { font-size: $font-size-lg; }
+}
+
+.card__desc {
+  font-size: $font-size-sm;
+  color: $color-text-light;
+  line-height: 1.8;
+}

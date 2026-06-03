@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "team": "Management",
+    "services": "Services",
+    "projects": "Our Work",
+    "contact": "Contact Us"
+  },
+  "footer": {
+    "tagline": "We All Work For Your Life",
+    "desc": "A specialized company in securing water bodies and training lifeguards according to international standards",
+    "links_title": "Quick Links",
+    "services_title": "Our Services",
+    "contact_title": "Contact Us",
+    "services_list": [
+      "Water Body Security",
+      "Lifeguard Training & Qualification",
+      "First Aid Services",
+      "Rescue Equipment Supply",
+      "Certified Certificates"
+    ],
+    "address": "19 College of Commerce St., Al-Ahram, Benha, Qalyubia",
+    "email": "sealife952@gmail.com",
+    "copyright": "© 2025 Sea Life. All rights reserved.",
+    "accreditation": "Accredited by ILS International & Egyptian Diving and Lifesaving Federation"
+  }
+}

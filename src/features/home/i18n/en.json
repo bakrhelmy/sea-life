@@ -1,0 +1,127 @@
+{
+  "hero": {
+    "title": "Sea Life",
+    "subtitle": "For Rescue Services And Water Safety",
+    "tagline": "We All Work For Your Life",
+    "cta_primary": "Our Services",
+    "cta_secondary": "Contact Us"
+  },
+  "stats": {
+    "projects_count": "19",
+    "projects_label": "Completed Projects",
+    "years_count": "3",
+    "years_label": "Years of Experience",
+    "partners_count": "15",
+    "partners_label": "Success Partners",
+    "locations_count": "5",
+    "locations_label": "Governorates"
+  },
+  "why_us": {
+    "title": "Why Sea Life?",
+    "subtitle": "We combine academic expertise and international accreditation to deliver the highest water safety standards",
+    "items": [
+      {
+        "icon": "globe",
+        "title": "Internationally Certified",
+        "desc": "Trainers and lecturers accredited by the International Life Saving Federation ILS and the Egyptian Diving & Lifesaving Federation"
+      },
+      {
+        "icon": "academic",
+        "title": "Academic Excellence",
+        "desc": "Management team holding Master's degrees specializing in rescue and water safety from Benha University"
+      },
+      {
+        "icon": "clock",
+        "title": "Proven Seasonal Track Record",
+        "desc": "A solid portfolio from 2021 to present securing Egypt's top resorts across the North Coast and Red Sea"
+      },
+      {
+        "icon": "map",
+        "title": "Wide Geographic Coverage",
+        "desc": "We operate across the North Coast, Red Sea, Hurghada, Sokhna, and Qalyubia Governorate"
+      }
+    ]
+  },
+  "services_preview": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive water safety solutions aligned with international standards",
+    "cta": "View All Services",
+    "items": [
+      {
+        "icon": "shield",
+        "title": "Water Body Security",
+        "desc": "Providing qualified lifeguards for beaches, swimming pools, and water parks following international standards"
+      },
+      {
+        "icon": "certificate",
+        "title": "Lifeguard Training",
+        "desc": "Certified training programs accredited by the Egyptian and International Lifesaving Federation ILS"
+      },
+      {
+        "icon": "first-aid",
+        "title": "First Aid Services",
+        "desc": "Staff training in first aid with locally and internationally accredited certificates"
+      },
+      {
+        "icon": "tools",
+        "title": "Equipment Supply",
+        "desc": "Supply and installation of modern rescue equipment and designated Swimming Areas"
+      }
+    ]
+  },
+  "emergency": {
+    "title": "Emergency & Safety Standards",
+    "subtitle": "We apply the highest international emergency standards to ensure immediate and effective response at every site",
+    "badge": "ILS Certified",
+    "items": [
+      {
+        "label": "Full Risk Assessment Report",
+        "desc": "Comprehensive evaluation of all water hazards on site"
+      },
+      {
+        "label": "Emergency Action Plan (EAP)",
+        "desc": "Tailored emergency protocols for each facility"
+      },
+      {
+        "label": "Response Timings Per Area",
+        "desc": "Defined response windows for every zone of the venue"
+      },
+      {
+        "label": "Rescue Protocol & Statistics",
+        "desc": "Documented procedures and incident tracking"
+      },
+      {
+        "label": "Standard Operating Procedures",
+        "desc": "Unified operational guidelines for all staff"
+      },
+      {
+        "label": "Monthly, Inventory & Maintenance Reports",
+        "desc": "Regular reporting for full operational transparency"
+      }
+    ],
+    "cta": "Explore Our Services"
+  },
+  "projects_preview": {
+    "title": "Our Work",
+    "subtitle": "Proudly serving Egypt's top resorts and hotels along its coastlines",
+    "cta": "View All Projects",
+    "items": [
+      { "name": "Jaz Almaza Bay", "location": "North Coast", "year": "2023 – 2025" },
+      { "name": "Caesar Sodic Resort", "location": "North Coast", "year": "2024 – 2025" },
+      { "name": "Sea View Resort", "location": "North Coast", "year": "2024 – 2025" },
+      { "name": "Royal Beach Village", "location": "North Coast", "year": "2024 – 2025" },
+      { "name": "Porto Sokhna Hotel", "location": "Sokhna", "year": "2025" },
+      { "name": "Marsa Shajara Resort", "location": "Marsa Alam", "year": "2023 – 2025" }
+    ]
+  },
+  "partners": {
+    "title": "Partners in Success",
+    "tab_accreditation": "Accreditation Bodies",
+    "tab_clients": "Our Clients"
+  },
+  "cta_section": {
+    "title": "Ready to Secure Your Venue?",
+    "subtitle": "Our internationally certified team is ready to serve you anytime",
+    "cta": "Contact Us Now"
+  }
+}
