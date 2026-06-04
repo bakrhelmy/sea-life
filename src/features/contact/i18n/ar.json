@@ -1,0 +1,30 @@
+{
+  "page_hero": {
+    "title": "تواصل معنا",
+    "breadcrumb_home": "الرئيسية",
+    "breadcrumb_current": "تواصل معنا"
+  },
+  "contact": {
+    "info_title": "بيانات التواصل",
+    "info_subtitle": "نسعد بتواصلكم معنا في أي وقت، فريقنا جاهز للإجابة على جميع استفساراتكم",
+    "phones_title": "أرقام الهاتف",
+    "email_title": "البريد الإلكتروني",
+    "address_title": "العنوان",
+    "address": "19 شارع كلية تجارة، الأهرام، بنها، القليوبية",
+    "social_title": "تابعنا على",
+    "form_title": "أرسل رسالة",
+    "form_subtitle": "سنرد عليك في أقرب وقت ممكن",
+    "field_name": "الاسم الكامل",
+    "field_name_placeholder": "أدخل اسمك الكامل",
+    "field_email": "البريد الإلكتروني",
+    "field_email_placeholder": "example@email.com",
+    "field_phone": "رقم الهاتف",
+    "field_phone_placeholder": "01xxxxxxxxx",
+    "field_subject": "الموضوع",
+    "field_subject_placeholder": "موضوع رسالتك",
+    "field_message": "الرسالة",
+    "field_message_placeholder": "اكتب رسالتك هنا...",
+    "btn_submit": "إرسال الرسالة",
+    "map_title": "موقعنا على الخريطة"
+  }
+}

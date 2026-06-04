@@ -1,0 +1,30 @@
+{
+  "page_hero": {
+    "title": "Contact Us",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Contact Us"
+  },
+  "contact": {
+    "info_title": "Contact Information",
+    "info_subtitle": "We are happy to hear from you at any time. Our team is ready to answer all your inquiries",
+    "phones_title": "Phone Numbers",
+    "email_title": "Email Address",
+    "address_title": "Address",
+    "address": "19 College of Commerce St., Al-Ahram, Benha, Qalyubia",
+    "social_title": "Follow Us",
+    "form_title": "Send a Message",
+    "form_subtitle": "We will get back to you as soon as possible",
+    "field_name": "Full Name",
+    "field_name_placeholder": "Enter your full name",
+    "field_email": "Email Address",
+    "field_email_placeholder": "example@email.com",
+    "field_phone": "Phone Number",
+    "field_phone_placeholder": "01xxxxxxxxx",
+    "field_subject": "Subject",
+    "field_subject_placeholder": "Message subject",
+    "field_message": "Message",
+    "field_message_placeholder": "Write your message here...",
+    "btn_submit": "Send Message",
+    "map_title": "Our Location"
+  }
+}

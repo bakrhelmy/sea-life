@@ -8,9 +8,10 @@ export default getRequestConfig(async ({requestLocale}) => {
     locale = routing.defaultLocale;
   }
 
-  const common = (await import(`../../messages/${locale}.json`)).default;
-  const home   = (await import(`../features/home/i18n/${locale}.json`)).default;
-  const about  = (await import(`../features/about/i18n/${locale}.json`)).default;
+  const common  = (await import(`../../messages/${locale}.json`)).default;
+  const home    = (await import(`../features/home/i18n/${locale}.json`)).default;
+  const about   = (await import(`../features/about/i18n/${locale}.json`)).default;
+  const contact = (await import(`../features/contact/i18n/${locale}.json`)).default;
 
   return {
     locale,
@@ -18,6 +19,7 @@ export default getRequestConfig(async ({requestLocale}) => {
       ...common,
       home,
       about,
+      contact,
     }
   };
 });
